@@ -2,7 +2,7 @@
 
 # Hi there, I'm Agatha! 👋
 
-#### *I can do all things through Christ who strengthens me* ✞
+##### *I can do all things through Christ who strengthens me* ✞
 
 <a href="https://readme-typing-svg.demolab.com">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Exploring+Data+Engineering;Interested+in+Data+Science;Learning+AI+%26+Machine+Learning;Learning+%7C+Building+%7C+Growing" alt="Typing SVG" />
