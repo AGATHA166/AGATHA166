@@ -3,9 +3,9 @@
 # Hi guys, I'm Agatha! 👋
 
 <a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=B.Tech+Computer+Science+Student;Exploring+Data+Engineering;Interested+in+Data+Science+%26+AI;Learning+%7C+Building+%7C+Growing](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=B.Tech+Computer+Science+Student;Exploring+Data+Engineering;Interested+in+Data+Science+%26+AI;Learning+%7C+Building+%7C+Growing)" alt="Typing SVG" />
+&#x20; <img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=B.Tech+Computer+Science+Student;Exploring+Data+Engineering;Interested+in+Data+Science+%26+AI;Learning+%7C+Building+%7C+Growing](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=B.Tech+Computer+Science+Student;Exploring+Data+Engineering;Interested+in+Data+Science+%26+AI;Learning+%7C+Building+%7C+Growing)" alt="Typing SVG" />
 </a>
-<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&height=120\&section=header)" width="100%" />
+<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&height=120\&section=header)" width="100%" >
 </div>
 
 ## 👩‍💻 About Me
